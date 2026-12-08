@@ -47,7 +47,7 @@ if type(suppliedKey) == "string" and suppliedKey:find("%S") then
     end
 end
 
-local Ophyn = loadstring(game:HttpGet('https://raw.githubusercontent.com/bxordevs/destiny-public/refs/heads/main/key-ui'))()
+local Ophyn = loadstring(game:HttpGet('https://raw.githubusercontent.com/bxordevs/destiny-public/refs/heads/main/key-ui.lua'))()
 
 Ophyn.new({
     Title = "Project Destiny",
@@ -60,7 +60,7 @@ Ophyn.new({
 
     Intro = "true",
     startintro_size = 80,
-    squareintro_time = 0,
+    squareintro_time = 0.5,
 
     Changelogocolor = true,
     Changeiconscolor = true,
